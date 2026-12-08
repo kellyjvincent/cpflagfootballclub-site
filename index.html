@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Women's Flag Football Fundraiser</title>
-<meta name="claude:search" content="A donation website for a college women's club flag football team. Visitors see team photos, read why sport matters for women and why flag football is booming, explore six funding causes with a full season budget, pick a giving level tied to a real cost, and make a tax-deductible gift designated to the team. Also links to a contact form for sponsors and partners. Green and gold game-day look; a fundraising landing page or team donation page.">
+<meta name="claude:search" content="The home page of a donation website for a college women's club flag football team. Visitors see team photos, read why sport matters for women and why flag football is booming, explore six funding causes with a full season budget, pick a giving level tied to a real cost, and make a tax-deductible gift designated to the team. Also links to a contact form for sponsors and partners. Green and gold game-day look; a fundraising landing page or team donation page.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -42,7 +42,8 @@ nav{position:sticky;top:0;z-index:20;background:var(--deep);color:var(--chalk);p
 nav .wrap{display:flex;align-items:center;gap:12px 24px;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 22px "Barlow Condensed",sans-serif;margin-right:auto}
 .brand svg{width:36px;height:36px;flex:none}
-.links{display:flex;gap:4px 20px;flex-wrap:wrap}
+.links{display:flex;gap:4px 18px;flex-wrap:wrap}
+.links a[aria-current=page]{color:var(--gold)}
 .links a{text-decoration:none;font-weight:600;padding:8px 0}
 .links a:hover{color:var(--gold)}
 nav .btn{min-height:44px;padding:0 20px}
@@ -124,6 +125,36 @@ nav.open .menu .bars{display:none}
 .totals b{display:block;font:800 clamp(30px,3.4vw,40px)/1 "Barlow Condensed",sans-serif;font-variant-numeric:tabular-nums}
 .totals .all{background:var(--field);color:var(--chalk)}
 .totals .all b{color:var(--gold)}
+
+.check{margin-top:28px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:20px 32px;background:rgba(255,255,255,.07);border-radius:16px;padding:22px}
+.check h3{font-size:28px;margin-bottom:6px}
+.check dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 16px}
+.check dt{font-weight:700;color:var(--gold)}
+.check dd{margin:0}
+.check address{font-style:normal;line-height:1.5}
+.phead{padding-bottom:clamp(28px,3vw,48px)}
+.phead h1{font-size:clamp(44px,6.4vw,80px)}
+.phead p{font-size:20px;color:#e3eee7;margin-top:14px}
+.reel{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:20px;margin-top:24px}
+.reel figure{margin:0}
+.reel video,.reel img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:14px;background:#0d2e22;display:block}
+.reel img{aspect-ratio:4/3}
+.reel figcaption{font-size:15px;color:var(--soft);margin-top:8px}
+.feature{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:24px;align-items:center;margin-top:8px}
+.feature img{width:100%;border-radius:16px}
+.dates{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(10.5em,1fr));gap:12px}
+.dates li{background:var(--card);border-radius:14px;padding:16px;border-top:5px solid var(--gold)}
+.dates b{display:block;font:800 40px/1 "Barlow Condensed",sans-serif}
+.dates span{font-size:15px;color:var(--soft)}
+.dates li.past{opacity:.55;border-top-color:var(--line)}
+.sched{width:100%;border-collapse:collapse;margin-top:12px}
+.sched th,.sched td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.sched th{font-size:15px;color:var(--soft);font-weight:600}
+.sched td:first-child{font:800 24px/1 "Barlow Condensed",sans-serif;white-space:nowrap}
+.facts{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:28px}
+.facts div{background:rgba(255,255,255,.08);border-radius:14px;padding:16px}
+.facts b{display:block;font:800 36px/1 "Barlow Condensed",sans-serif;color:var(--gold)}
+@media(max-width:760px){.check,.feature{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:last-child{grid-column:1/-1}}
 /* give */
 .give{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;margin-top:28px;align-items:start}
 .tiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
@@ -180,8 +211,9 @@ footer h3{color:#fff;font-size:22px;margin-bottom:8px}
 footer p{max-width:none}
 dialog{border:0;border-radius:18px;padding:28px;max-width:min(92vw,480px);background:var(--chalk);color:#0f1f18}
 dialog::backdrop{background:rgba(5,20,14,.7)}
+@media(max-width:1100px){.menu{display:inline-flex}.links{display:none;order:3;width:100%;flex-direction:column;gap:0;padding:8px 0 6px;border-top:1px solid rgba(255,255,255,.15)}nav.open .links{display:flex}.links a{padding:13px 4px;font-size:19px;border-bottom:1px solid rgba(255,255,255,.08)}.links a:last-child{border-bottom:0}nav{max-height:100svh;overflow-y:auto}}
 @media(max-width:900px){.timeline{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:28px}.timeline::before{display:none}.easy{grid-template-columns:repeat(2,minmax(0,1fr))}.give{grid-template-columns:minmax(0,1fr)}.panel{position:static}.tally{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:760px){.hero .top,.two,.final,footer .wrap,.staff,.rosters,.contact{grid-template-columns:minmax(0,1fr)}.menu{display:inline-flex}.links{display:none;order:3;width:100%;flex-direction:column;gap:0;padding:8px 0 6px;border-top:1px solid rgba(255,255,255,.15)}nav.open .links{display:flex}.links a{padding:13px 4px;font-size:19px;border-bottom:1px solid rgba(255,255,255,.08)}.links a:last-child{border-bottom:0}nav{max-height:100svh;overflow-y:auto}.totals{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.hero .top,.two,.final,footer .wrap,.staff,.rosters,.contact{grid-template-columns:minmax(0,1fr)}.totals{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){body{font-size:16px}.shot{aspect-ratio:4/3}.tiers,.sponsor,.ways{grid-template-columns:repeat(2,minmax(0,1fr))}.timeline{grid-template-columns:minmax(0,1fr)}.timeline li{padding:0 0 0 44px}.timeline li::before{top:2px}.easy{grid-template-columns:minmax(0,1fr)}.cause{grid-template-columns:76px minmax(0,1fr)}.cause img{width:76px;height:57px}.cause .amt{grid-column:2;grid-row:1;text-align:left;font-size:26px}.cause>div:nth-child(2){grid-column:1/-1}.brand{font-size:18px}.brand svg{width:30px;height:30px}nav .btn{padding:0 16px}.sponsor{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:400px){.tiers,.ways{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#fill{transition:none!important}}
@@ -196,7 +228,7 @@ dialog::backdrop{background:rgba(5,20,14,.7)}
       <span class="full">Cal Poly Women's Flag Football Club</span><span class="short">Cal Poly Flag</span>
     </a>
     <div class="links" id="navLinks">
-      <a href="#why">Why it matters</a><a href="#flag">Why flag</a><a href="#team">The team</a><a href="#needs">Where it goes</a><a href="#contact">Sponsor us</a>
+      <a href="#why">Why it matters</a><a href="#team">The team</a><a href="#needs">Where it goes</a><a href="game-days.html">Game Days</a><a href="highlights.html">Highlights</a><a href="#contact">Sponsor us</a>
     </div>
     <a class="btn gold" href="#give">Donate</a>
     <button class="menu" type="button" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><svg class="bars" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg><svg class="x" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
@@ -345,6 +377,14 @@ dialog::backdrop{background:rgba(5,20,14,.7)}
         <small>Mockup button. On the live site this hands off to ASI's secure payment page with the team designation and chosen cause attached, so ASI credits every gift to the club. ASI sends your tax receipt.</small>
       </div>
     </div>
+    <div class="check" id="check">
+      <div><h3>Prefer to give by check?</h3><p>Checks go to ASI Club Services, which credits the team when the memo names us. Gifts by check are tax deductible too.</p><p class="src">From Cal Poly's <a href="https://clubs.calpoly.edu/club-sports/giving-0">Club Sports giving page</a>. Questions: ASI Club Services, (805) 756&#8209;6448.</p></div>
+      <dl>
+        <dt>Pay to</dt><dd>ASI - Cal Poly Clubs</dd>
+        <dt>Memo</dt><dd>Women's Club Flag Football</dd>
+        <dt>Mail to</dt><dd><address>Cal Poly Club Sports Council<br>ASI Club Services<br>1 Grand Avenue<br>San Luis Obispo, CA 93407&#8209;0675</address></dd>
+      </dl>
+    </div>
   </div>
 </section>
 
@@ -376,10 +416,10 @@ dialog::backdrop{background:rgba(5,20,14,.7)}
     <div>
       <details open><summary>Who are you?</summary><p>A student-run women's club team at Cal Poly San Luis Obispo with a travel team and a developmental team, open to every woman on campus, from former varsity athletes to total beginners. This is the club's own site, not an official university page.</p></details>
       <details><summary>Is my gift tax deductible?</summary><p>Yes. Gifts are made to Associated Students, Inc. (ASI) at Cal Poly, a registered 501(c)(3) tax-exempt organization (EIN 95&#8209;2308831), and designated to the Club Flag Football team. They're tax deductible to the extent allowed by law, and ASI sends a receipt for your records.</p></details>
-      <details><summary>How do I know my gift reaches the team?</summary><p>Every gift is tagged with the team's designation, so ASI credits it to Club Flag Football's account. If you give by check, write "Cal Poly Club Flag Football" on the memo line.</p></details>
+      <details><summary>How do I know my gift reaches the team?</summary><p>Every gift is tagged with the team's designation, so ASI credits it to Club Flag Football's account. If you give by check, make it payable to "ASI - Cal Poly Clubs" and write "Women's Club Flag Football" on the memo line (<a href="#check">mailing details</a>).</p></details>
       <details><summary>Can I choose what my gift pays for?</summary><p>Yes. Pick one of the six causes when you give, or choose "Where it's needed most" and we'll put it toward the biggest gap.</p></details>
       <details><summary>Can I give hotel rooms, meals or gear instead of cash?</summary><p>Yes, and it goes a long way. Use the <a href="https://forms.gle/iBcvGda9ipRML1of8">contact form</a> and choose "In-kind donation".</p></details>
-      <details><summary>Can I come watch?</summary><p>Please do. We host 10 home round robins this season, and home games are free. Dates go up on <a href="https://www.instagram.com/cpflagfootballclub/">Instagram @cpflagfootballclub</a>.</p></details>
+      <details><summary>Can I come watch?</summary><p>Please do. We host home round robins all season, and they're free to watch. See <a href="game-days.html">Game Days</a> for dates, and follow <a href="https://www.instagram.com/cpflagfootballclub/">Instagram @cpflagfootballclub</a>.</p></details>
     </div>
   </div>
 </section>
@@ -393,9 +433,9 @@ dialog::backdrop{background:rgba(5,20,14,.7)}
 
 <footer class="band">
   <div class="wrap">
-    <div><h3>Cal Poly Women's Flag Football Club</h3><p>Student-run club team, San Luis Obispo, California. Donations are received by Associated Students, Inc. (ASI) at Cal Poly, a 501(c)(3) nonprofit, EIN 95&#8209;2308831, and designated to the club. This is the club's own website and is not an official site of California Polytechnic State University.</p></div>
-    <div><h3>Contact</h3><p><a href="https://forms.gle/iBcvGda9ipRML1of8">Contact, sponsorship and in-kind form</a><br><a href="https://www.instagram.com/cpflagfootballclub/">Instagram @cpflagfootballclub</a></p></div>
-    <div><h3>Play with us</h3><p>Tryouts each fall and winter. No experience needed: our developmental team will teach you the game.</p></div>
+    <div><h3>Cal Poly Women's Flag Football Club</h3><p>Student-run club team at <a href="https://www.calpoly.edu/">Cal Poly</a>, 1 Grand Avenue, San Luis Obispo, CA 93407. Donations are received by Associated Students, Inc. (ASI) at Cal Poly, a 501(c)(3) nonprofit, EIN 95&#8209;2308831, and designated to the club. This is the club's own website and is not an official site of California Polytechnic State University.</p></div>
+    <div><h3>Contact</h3><p><a href="https://forms.gle/iBcvGda9ipRML1of8">Contact Us</a><br><a href="https://forms.gle/r1PijhuR4ENEhReR6">Join our mailing list for news &amp; events</a><br><a href="https://www.instagram.com/cpflagfootballclub/">Instagram @cpflagfootballclub</a></p></div>
+    <div><h3>Play with us</h3><p>Tryouts each fall and winter. No experience needed: our developmental team will teach you the game. <a href="game-days.html">See game days</a>.</p></div>
   </div>
 </footer>
 
