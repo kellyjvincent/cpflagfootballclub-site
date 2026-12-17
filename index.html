@@ -476,8 +476,8 @@ $('driveBox').setAttribute('aria-label',`${fmt(RAISED)} raised of ${fmt(GOAL)}`)
 requestAnimationFrame(()=>requestAnimationFrame(()=>$('fill').style.width=Math.min(100,RAISED/GOAL*100)+'%'));
 
 /* rosters */
-const TRAVEL=['Payton Stern','Chloe Woods','Rachelle Baeza','Morgan Spoto','Kiki Breshears','Claire von Ting','Alexa Vincent','Brette Andrews','Carly Renison','Lacey Lou Haggar','Bella Casillas','Chloe Malone','Claire Sullivan','Emily Cser','Ilaria Bronzini','Lani Delorefice','Maddie Fallows','LolaBelle Acosta','Neela Bagley','Malley Ott','Sami Manzo','Ale Remolina','Riley Hampton','Sadie Roney','Victoria Rizzo','Zoey Halaby','Dasia Rodriguez','Bella Hudson','Victoria Roa','Carolyn Wagner'];
-const DEV=['Amy Larkins','Audrey Bennette','Cali Scolnick','Cyenna Grijalva','Fatima Gonzalez','Grace Mills','Ilah McKenzie','Izzy Montague','Joanna Nguyen','Jordyn Dutto','Josie Templeton','Karli Stefanik','Leah Mullins','Lexie Snyder','Lucy Elliott','Sarah Yu','Mya Miguel','Petra Napier','Phoebe Simpson','Sophia Martinez','Sophia Shelton','Whitney Cser'];
+const TRAVEL=['Payton Stern','Chloe Woods','Rachelle Baeza','Morgan Spoto','Kiki Breshears','Claire von Ting','Alexa Vincent','Brette Andrews','Carly Renison','Lacey Lou Haggar','Bella Casillas','Chloe Malone','Claire Sullivan','Emily Cser','Ilaria Bronzini','Lani Delorefice','Maddie Fallows','LolaBelle Acosta','Malley Ott','Sami Manzo','Ale Remolina','Riley Hampton','Sadie Roney','Victoria Rizzo','Zoey Halaby','Dasia Rodriguez','Bella Hudson','Victoria Roa','Carolyn Wagner'];
+const DEV=['Amy Larkins','Audrey Bennette','Cali Scolnick','Cyenna Grijalva','Fatima Gonzalez','Grace Mills','Ilah McKenzie','Izzy Montague','Joanna Nguyen','Jordyn Dutto','Josie Templeton','Karli Stefanik','Leah Mullins','Sarah Yu','Mya Miguel','Petra Napier','Sophia Martinez','Sophia Shelton','Whitney Cser'];
 $('travel').innerHTML=TRAVEL.map(n=>`<li>${esc(n)}</li>`).join('');$('dev').innerHTML=DEV.map(n=>`<li>${esc(n)}</li>`).join('');
 $('nT').textContent=TRAVEL.length+' players';$('nD').textContent=DEV.length+' players';
 
